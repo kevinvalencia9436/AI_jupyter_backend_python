@@ -14,7 +14,7 @@ configurations and re-install them.
 
 ```console
 $ python -m sorna.integration.jupyter.install --clean-only
-Removing existing Sorna kernel: C11 on Sorna
+Removing existing Sorna kernel: C11 on Sorna 
 ...
 
 $ pip uninstall sorna-jupyter-integration
